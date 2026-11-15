@@ -1,0 +1,1860 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>sPods株式会社様 生成AI活用 ご支援内容｜株式会社コミクス</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #221714;
+        --text: #2f2a28;
+        --blue: #0068b6;
+        --blue-deep: #004e8a;
+        --blue-wash: #eef5fb;
+        --verm: #fb4113;
+        --verm-deep: #c9300a;
+        --verm-wash: #fff2ec;
+        --paper: #ffffff;
+        --band: #f5f6f7;
+        --line: #d1d3d7;
+        --note: #4b4643;
+        --display:
+          "Zen Kaku Gothic New", "Noto Sans JP", "Hiragino Sans", "Yu Gothic",
+          sans-serif;
+        --body:
+          "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+        --num: "Barlow Condensed", "Zen Kaku Gothic New", sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--text);
+        font-family: var(--body);
+        font-size: 17px;
+        line-height: 1.85;
+        overflow-x: hidden;
+      }
+      a {
+        color: var(--blue-deep);
+        text-underline-offset: 3px;
+        overflow-wrap: anywhere;
+      }
+      a:focus-visible {
+        outline: 3px solid var(--verm);
+        outline-offset: 3px;
+      }
+      p {
+        margin: 0 0 1em;
+      }
+      strong {
+        color: var(--ink);
+        font-weight: 700;
+      }
+      .wrap {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* ヘッダー */
+      .top {
+        border-bottom: 1px solid var(--line);
+        padding: 14px 0;
+        font-size: 15px;
+        color: var(--note);
+      }
+      .top .wrap {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .top b {
+        color: var(--blue);
+        font-family: var(--display);
+        letter-spacing: 0.04em;
+      }
+
+      /* 冒頭 */
+      .hero {
+        padding: 64px 0 48px;
+      }
+      .hero .to {
+        display: inline-block;
+        font-family: var(--display);
+        font-weight: 700;
+        font-size: 20px;
+        color: var(--ink);
+        border-left: 6px solid var(--blue);
+        padding-left: 14px;
+        margin-bottom: 26px;
+      }
+      .hero h1 {
+        font-family: var(--display);
+        font-weight: 900;
+        font-size: clamp(32px, 5.2vw, 54px);
+        line-height: 1.3;
+        color: var(--ink);
+        margin: 0 0 22px;
+        letter-spacing: 0.01em;
+        text-wrap: balance;
+      }
+      .hero h1 em {
+        font-style: normal;
+        color: var(--blue);
+      }
+      .hero .lead {
+        font-size: 19px;
+        max-width: 46em;
+        margin-bottom: 34px;
+      }
+      .facts {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        border-top: 2px solid var(--ink);
+      }
+      .facts > div {
+        padding: 20px 20px 6px 0;
+        border-right: 1px solid var(--line);
+      }
+      .facts > div + div {
+        padding-left: 24px;
+      }
+      .facts > div:last-child {
+        border-right: 0;
+      }
+      .facts .n {
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 60px;
+        line-height: 1;
+        color: var(--ink);
+      }
+      .facts .n small {
+        font-family: var(--display);
+        font-size: 20px;
+        font-weight: 700;
+        margin-left: 4px;
+      }
+      .facts .n.accent {
+        color: var(--verm-deep);
+      }
+      .facts p {
+        margin: 8px 0 0;
+        font-size: 17px;
+        line-height: 1.6;
+      }
+
+      /* 目次 */
+      .toc {
+        background: var(--band);
+        padding: 22px 0;
+        margin-bottom: 8px;
+      }
+      .toc ol {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px 20px;
+      }
+      .toc a {
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 17px;
+        color: var(--ink);
+        display: block;
+        padding: 4px 0;
+      }
+      .toc a span {
+        font-family: var(--num);
+        color: var(--verm-deep);
+        font-size: 20px;
+        margin-right: 8px;
+      }
+      .toc a:hover {
+        color: var(--blue-deep);
+      }
+
+      /* 章 */
+      section {
+        padding: 64px 0 24px;
+      }
+      .sec-no {
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 22px;
+        color: var(--verm-deep);
+        letter-spacing: 0.08em;
+      }
+      h2 {
+        font-family: var(--display);
+        font-weight: 900;
+        font-size: clamp(26px, 3.6vw, 36px);
+        line-height: 1.4;
+        color: var(--ink);
+        margin: 4px 0 18px;
+        text-wrap: balance;
+      }
+      h3 {
+        font-family: var(--display);
+        font-weight: 700;
+        font-size: 22px;
+        line-height: 1.5;
+        color: var(--ink);
+        margin: 0 0 8px;
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        word-break: auto-phrase;
+      }
+      .nw {
+        white-space: nowrap;
+      }
+      .intro {
+        max-width: 46em;
+        margin-bottom: 28px;
+      }
+      .src {
+        font-size: 15px;
+        color: var(--note);
+        line-height: 1.7;
+      }
+      .lbl {
+        display: inline-block;
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 1.6;
+        padding: 0 10px;
+        margin-right: 6px;
+        color: #fff;
+        background: var(--ink);
+        vertical-align: 2px;
+      }
+      .lbl.fact {
+        background: var(--blue-deep);
+      }
+      .lbl.est {
+        background: var(--verm-deep);
+      }
+
+      /* 01 事業の理解 */
+      .profile {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        border: 2px solid var(--ink);
+      }
+      .profile > div {
+        padding: 24px 24px 18px;
+        border-right: 1px solid var(--line);
+      }
+      .profile > div:last-child {
+        border-right: 0;
+      }
+      .profile .tag {
+        display: inline-block;
+        font-size: 15px;
+        font-weight: 700;
+        padding: 2px 12px;
+        margin-bottom: 10px;
+        color: #fff;
+        background: var(--blue);
+      }
+      .profile ul {
+        margin: 6px 0 0;
+        padding-left: 1.2em;
+      }
+      .profile li {
+        margin-bottom: 4px;
+      }
+      .tl {
+        list-style: none;
+        margin: 18px 0 0;
+        padding: 0;
+        border-top: 2px solid var(--ink);
+      }
+      .tl li {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        gap: 16px;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .tl .d {
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 1.3;
+        color: var(--blue-deep);
+      }
+      .tl b {
+        color: var(--ink);
+      }
+
+      /* 02 論点 */
+      .issues {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+      .issue {
+        background: var(--band);
+        border-top: 4px solid var(--verm);
+        padding: 20px 22px 16px;
+      }
+      .issue h3 {
+        font-size: 20px;
+        margin: 6px 0 8px;
+      }
+      .issue p {
+        font-size: 17px;
+        line-height: 1.75;
+        margin: 0 0 10px;
+      }
+      .issue .why {
+        font-size: 16px;
+        color: var(--text);
+        border-top: 1px dashed var(--line);
+        padding-top: 8px;
+        margin: 0;
+      }
+      .issue .why b {
+        color: var(--blue-deep);
+      }
+
+      /* 03 実施できること */
+      .area {
+        margin-top: 44px;
+      }
+      .area-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 8px;
+        margin-bottom: 18px;
+        flex-wrap: wrap;
+      }
+      .area-head .letter {
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 40px;
+        line-height: 1;
+        color: var(--blue);
+      }
+      .area-head h3 {
+        font-size: 24px;
+        margin: 0;
+      }
+      .area-head p {
+        margin: 0;
+        font-size: 17px;
+        color: var(--note);
+        flex-basis: 100%;
+      }
+      .cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+      }
+      .card {
+        border: 1px solid var(--line);
+        border-left: 5px solid var(--blue);
+        padding: 20px 22px 18px;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+      }
+      .card.focus {
+        border-left-color: var(--verm);
+        background: var(--verm-wash);
+      }
+      .card .badge {
+        align-self: flex-start;
+        font-size: 15px;
+        font-weight: 700;
+        color: #fff;
+        background: var(--verm-deep);
+        padding: 1px 10px;
+        margin-bottom: 6px;
+      }
+      .card .id {
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 20px;
+        color: var(--verm-deep);
+        letter-spacing: 0.06em;
+      }
+      .card h4 {
+        font-family: var(--display);
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 1.5;
+        color: var(--ink);
+        margin: 2px 0 8px;
+      }
+      .card p {
+        font-size: 17px;
+        line-height: 1.75;
+        margin: 0 0 10px;
+      }
+      .card .out {
+        font-size: 17px;
+        background: var(--band);
+        padding: 8px 12px;
+        margin: 0 0 12px;
+      }
+      .card.focus .out {
+        background: #fff;
+      }
+      .card .out b {
+        color: var(--ink);
+      }
+      .card .svc {
+        margin-top: auto;
+        border-top: 1px dashed var(--line);
+        padding-top: 10px;
+        font-size: 17px;
+        line-height: 1.6;
+      }
+      .card .svc b {
+        color: var(--blue-deep);
+      }
+
+      /* 04 当社の実施 */
+      .own {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      .own th,
+      .own td {
+        text-align: left;
+        vertical-align: top;
+        padding: 16px 14px;
+        border-bottom: 1px solid var(--line);
+      }
+      .own thead th {
+        font-size: 15px;
+        color: #fff;
+        background: var(--ink);
+        font-weight: 700;
+        border-bottom: 0;
+      }
+      .own td:first-child {
+        width: 32%;
+      }
+      .own .big {
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 34px;
+        line-height: 1.1;
+        color: var(--blue-deep);
+        display: block;
+      }
+      .own .big small {
+        font-family: var(--display);
+        font-size: 17px;
+        font-weight: 700;
+        margin-left: 2px;
+      }
+      .own .src {
+        display: block;
+        margin-top: 4px;
+      }
+
+      /* 05 サービス対応 */
+      .svcs {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+      }
+      .sv {
+        border: 2px solid var(--ink);
+        padding: 22px 24px 18px;
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+      }
+      .sv.main {
+        border-color: var(--blue);
+        background: var(--blue-wash);
+      }
+      .sv .lab {
+        align-self: flex-start;
+        font-size: 15px;
+        font-weight: 700;
+        color: #fff;
+        background: var(--ink);
+        padding: 2px 12px;
+        margin-bottom: 10px;
+      }
+      .sv.main .lab {
+        background: var(--blue);
+      }
+      .sv h3 {
+        font-size: 21px;
+        margin-bottom: 6px;
+      }
+      .sv p {
+        font-size: 17px;
+        margin: 0 0 10px;
+        line-height: 1.75;
+      }
+      .sv dl {
+        margin: auto 0 0;
+        border-top: 1px solid var(--line);
+        padding-top: 10px;
+        font-size: 17px;
+        line-height: 1.65;
+      }
+      .sv dt {
+        font-weight: 700;
+        color: var(--ink);
+      }
+      .sv dd {
+        margin: 0 0 6px;
+      }
+      .sv.wide {
+        grid-column: 1 / -1;
+        background: var(--band);
+        border-color: var(--line);
+      }
+
+      .price {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 8px;
+      }
+      .price th,
+      .price td {
+        text-align: left;
+        vertical-align: top;
+        padding: 16px 14px;
+        border-bottom: 1px solid var(--line);
+      }
+      .price thead th {
+        font-size: 15px;
+        color: #fff;
+        background: var(--ink);
+        font-weight: 700;
+      }
+      .price td:first-child {
+        font-family: var(--display);
+        font-weight: 700;
+        color: var(--ink);
+        font-size: 18px;
+        width: 32%;
+      }
+      .price td.yen {
+        font-family: var(--display);
+        font-weight: 700;
+        color: var(--verm-deep);
+        font-size: 19px;
+        width: 30%;
+      }
+
+      /* 06 進め方 */
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        counter-reset: st;
+        border: 1px solid var(--line);
+      }
+      .steps div {
+        padding: 22px 20px;
+        border-right: 1px solid var(--line);
+        counter-increment: st;
+      }
+      .steps div:last-child {
+        border-right: 0;
+      }
+      .steps div::before {
+        content: "0" counter(st);
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 34px;
+        color: var(--blue);
+        display: block;
+        line-height: 1;
+        margin-bottom: 8px;
+      }
+      .steps h3 {
+        font-size: 19px;
+      }
+      .steps p {
+        font-size: 17px;
+        line-height: 1.7;
+        margin: 0;
+      }
+      .plan90 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        margin-top: 28px;
+      }
+      .ph {
+        border: 2px solid var(--ink);
+        padding: 22px 22px 18px;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+      }
+      .ph.first {
+        border-color: var(--verm);
+        background: var(--verm-wash);
+      }
+      .ph .when {
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 30px;
+        line-height: 1;
+        color: var(--ink);
+      }
+      .ph .when small {
+        font-family: var(--display);
+        font-size: 17px;
+        font-weight: 700;
+        margin-left: 4px;
+      }
+      .ph h3 {
+        font-size: 19px;
+        margin: 10px 0 6px;
+      }
+      .ph ul {
+        margin: 0 0 12px;
+        padding-left: 1.2em;
+        font-size: 17px;
+      }
+      .ph li {
+        margin-bottom: 4px;
+      }
+      .ph .kpi {
+        margin-top: auto;
+        border-top: 1px dashed var(--line);
+        padding-top: 10px;
+        font-size: 17px;
+        line-height: 1.6;
+      }
+      .ph .kpi b {
+        color: var(--blue-deep);
+      }
+
+      /* 07 任せない仕事 */
+      .split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+      .split > div {
+        padding: 24px 26px;
+      }
+      .split .human {
+        border: 2px solid var(--ink);
+      }
+      .split .ai {
+        border: 2px solid var(--blue);
+        background: var(--blue-wash);
+      }
+      .split ul {
+        margin: 8px 0 0;
+        padding-left: 1.2em;
+      }
+      .split li {
+        margin-bottom: 4px;
+      }
+      .asks {
+        counter-reset: q;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .asks li {
+        counter-increment: q;
+        position: relative;
+        padding: 18px 0 18px 64px;
+        border-bottom: 1px solid var(--line);
+        font-size: 18px;
+      }
+      .asks li::before {
+        content: "Q" counter(q);
+        position: absolute;
+        left: 0;
+        top: 14px;
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 32px;
+        color: var(--verm-deep);
+      }
+
+      /* 注記 */
+      .notes {
+        background: var(--band);
+        margin-top: 64px;
+        padding: 44px 0 36px;
+      }
+      .notes h2 {
+        font-size: 24px;
+      }
+      .notes ul {
+        margin: 0 0 18px;
+        padding-left: 1.2em;
+        font-size: 15.5px;
+        line-height: 1.8;
+      }
+      .notes h3 {
+        font-size: 18px;
+        margin-top: 20px;
+      }
+      footer {
+        padding: 36px 0 56px;
+        font-size: 17px;
+      }
+      footer .sig {
+        font-family: var(--display);
+        font-weight: 700;
+        color: var(--ink);
+        font-size: 19px;
+        line-height: 1.7;
+      }
+
+      @media (max-width: 860px) {
+        .hero {
+          padding: 40px 0 32px;
+        }
+        .facts,
+        .profile,
+        .issues,
+        .cards,
+        .svcs,
+        .split,
+        .plan90 {
+          grid-template-columns: 1fr;
+        }
+        .facts > div {
+          border-right: 0;
+          border-bottom: 1px solid var(--line);
+          padding: 16px 0 12px;
+        }
+        .facts > div + div {
+          padding-left: 0;
+        }
+        .profile > div {
+          border-right: 0;
+          border-bottom: 1px solid var(--line);
+        }
+        .profile > div:last-child {
+          border-bottom: 0;
+        }
+        .toc ol {
+          grid-template-columns: 1fr 1fr;
+        }
+        .steps {
+          grid-template-columns: 1fr 1fr;
+        }
+        .steps div:nth-child(2) {
+          border-right: 0;
+        }
+        .steps div:nth-child(-n + 2) {
+          border-bottom: 1px solid var(--line);
+        }
+        section {
+          padding: 48px 0 16px;
+        }
+        .own thead,
+        .price thead {
+          display: none;
+        }
+        .own tr,
+        .price tr {
+          display: block;
+          border-bottom: 2px solid var(--ink);
+          padding: 12px 0;
+        }
+        .own td,
+        .price td {
+          display: block;
+          width: 100% !important;
+          border-bottom: 0;
+          padding: 6px 0;
+        }
+        .own td[data-l]::before,
+        .price td[data-l]::before {
+          content: attr(data-l);
+          display: block;
+          font-size: 15px;
+          font-weight: 700;
+          color: var(--blue-deep);
+          font-family: var(--body);
+        }
+      }
+      @media (max-width: 480px) {
+        .wrap {
+          padding: 0 18px;
+        }
+        .steps {
+          grid-template-columns: 1fr;
+        }
+        .steps div {
+          border-right: 0;
+          border-bottom: 1px solid var(--line);
+        }
+        .steps div:last-child {
+          border-bottom: 0;
+        }
+        .facts .n {
+          font-size: 52px;
+        }
+        .tl li {
+          grid-template-columns: 1fr;
+          gap: 2px;
+        }
+      }
+      @media print {
+        .toc {
+          display: none;
+        }
+        section {
+          padding: 28px 0 8px;
+        }
+        .card,
+        .sv,
+        .ph,
+        .issue {
+          break-inside: avoid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top">
+      <div class="wrap">
+        <span><b>COMIX</b>　株式会社コミクス</span>
+        <span>2026年11月15日　面談前のご提案資料</span>
+      </div>
+    </div>
+
+    <header class="hero">
+      <div class="wrap">
+        <div class="to">
+          <span class="nw">sPods株式会社</span>　<span class="nw"
+            >代表取締役 磯部 洋子 様</span
+          >
+        </div>
+        <h1>
+          「問い」に向き合う時間を増やし、<br /><em>調べる・書く・つなぐ</em
+          >は生成AIへ。
+        </h1>
+        <p class="lead">
+          貴社の公式サイト、プレスリリース、募集情報を読み、案件ごとに専門家が集まる貴社の働き方に合わせて、生成AIで実施できる内容をまとめました。各項目には、当社のどのご支援で実施するかを記載しています。面談では、どこから始めるかをご一緒に決めさせてください。
+        </p>
+        <div class="facts">
+          <div>
+            <div class="n">23<small>項目</small></div>
+            <p>
+              安全な土台・ギルド運営・探索と試作・提案・COLDRAW・発信の6領域
+            </p>
+          </div>
+          <div>
+            <div class="n">90<small>日</small></div>
+            <p>最初の一歩から、効果を測るところまでの進行案</p>
+          </div>
+          <div>
+            <div class="n accent">304<small>社</small></div>
+            <p>当社の生成AI活用の支援実績（2026年9月末現在）</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="目次">
+      <div class="wrap">
+        <ol>
+          <li>
+            <a href="#s1"><span>01</span>貴社の事業の理解</a>
+          </li>
+          <li>
+            <a href="#s2"><span>02</span>生産性の論点</a>
+          </li>
+          <li>
+            <a href="#s3"><span>03</span>実施できること</a>
+          </li>
+          <li>
+            <a href="#s4"><span>04</span>当社が実施していること</a>
+          </li>
+          <li>
+            <a href="#s5"><span>05</span>対応するご支援</a>
+          </li>
+          <li>
+            <a href="#s6"><span>06</span>進め方と最初の90日</a>
+          </li>
+          <li>
+            <a href="#s7"><span>07</span>任せない仕事・確認事項</a>
+          </li>
+          <li>
+            <a href="#notes"><span>＊</span>注記と出典</a>
+          </li>
+        </ol>
+      </div>
+    </nav>
+
+    <main>
+      <!-- 01 -->
+      <section id="s1">
+        <div class="wrap">
+          <div class="sec-no">01</div>
+          <h2>公開情報から読み取った、貴社の事業</h2>
+          <p class="intro">
+            <span class="lbl fact">事実</span>以下は、公式サイト・PR
+            TIMES・Wantedly
+            に掲載されている内容を当社で要約したものです（2026年11月15日に確認）。
+          </p>
+          <div class="profile">
+            <div>
+              <span class="tag">組織のかたち</span>
+              <p>
+                「価値創造・社会実装のプロフェッショナル・アライアンス」として2018年8月に設立。社員を置かず、案件ごとに最適な専門家でチームを組む、ギルド型の組織です。
+              </p>
+              <p>
+                公式サイトには Members と Supporters
+                として約50名のプロジェクトビルダーが掲載されています。
+              </p>
+            </div>
+            <div>
+              <span class="tag">事業内容</span>
+              <ul>
+                <li>新規事業・R&amp;D の伴走型支援、共同開発</li>
+                <li>企業間コラボレーション、パートナーシップ支援</li>
+                <li>戦略・事業企画・マーケティング・ブランド・営業支援</li>
+                <li>電子機器の商品企画・設計・デザイン、UI/UX/BX</li>
+                <li>ソフトウェア・ネットサービスの企画開発、研修・イベント</li>
+              </ul>
+            </div>
+            <div>
+              <span class="tag">向き合う相手</span>
+              <p>
+                大手企業、スタートアップ、政府・自治体、研究機関、非営利団体。調査にとどまらず、試作・生産・販路の開拓まで「届ける」ことに取り組まれています。
+              </p>
+              <p>
+                磯部様はソニーで約15年、PlayStation や Walkman
+                の企画に携わり、VIVITA・Mistletoe を経て創業されています。
+              </p>
+            </div>
+          </div>
+
+          <h3 style="margin-top: 44px">
+            代表的なプロジェクト「COLDRAW」の歩み
+          </h3>
+          <p class="src">
+            植物素材の香りと味を独自の冷温減圧技術で抽出する取り組み。Wantedly
+            では JT
+            との共創プロジェクトから生まれたと紹介されています。2024年10月に
+            COLDRAW株式会社（磯部様が共同代表）として別法人化されています。
+          </p>
+          <ol class="tl">
+            <li>
+              <span class="d">2023.03</span
+              ><span
+                ><b>SXSW 2023</b> に出展し、Innovation Awards
+                デザイン部門のファイナリストに選出</span
+              >
+            </li>
+            <li>
+              <span class="d">2023.11</span
+              ><span><b>CES Innovation Awards 2024</b> を受賞</span>
+            </li>
+            <li>
+              <span class="d">2023.12</span
+              ><span
+                >日ASEAN
+                の若手ビジネスリーダーのサミットで、ウェルカムドリンクのレシピ開発と抽出を担当</span
+              >
+            </li>
+            <li>
+              <span class="d">2024.10</span
+              ><span><b>COLDRAW株式会社</b>を設立</span>
+            </li>
+            <li>
+              <span class="d">2025.02</span
+              ><span
+                >三井不動産が展開する「&amp;mog」に COLDRAW
+                の抽出所を開設し、研究開発を推進</span
+              >
+            </li>
+            <li>
+              <span class="d">2026.01</span
+              ><span
+                ><b>CES 2026</b>
+                に出展。三井不動産と三菱UFJ銀行による食領域の協力覚書（MOU）の取り組みの一つとして参加</span
+              >
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 02 -->
+      <section id="s2">
+        <div class="wrap">
+          <div class="sec-no">02</div>
+          <h2>生成AIが効きそうな、6つの論点</h2>
+          <p class="intro">
+            <span class="lbl est">推定</span
+            >公開情報から当社が推定した論点です。面談でうかがう内容に合わせて見直します。各論点の下に、推定の根拠を記載しています。
+          </p>
+          <div class="issues">
+            <div class="issue">
+              <span class="lbl est">推定</span>
+              <h3>案件ごとにチームが変わる</h3>
+              <p>
+                メンバーが入れ替わるたびに、経緯の説明と知見の引き継ぎに時間がかかりやすい。
+              </p>
+              <p class="why">
+                <b>根拠</b
+                >　案件ごとにチームを組成（公式サイト）。募集に「業務手順が未整備な中でも」という記載（Wantedly）
+              </p>
+            </div>
+            <div class="issue">
+              <span class="lbl est">推定</span>
+              <h3>0→1の初動を速めたい</h3>
+              <p>
+                調査・企画書・試作の初版づくりが、検証に回せる回数を左右する。
+              </p>
+              <p class="why">
+                <b>根拠</b
+                >　企画書で終わらせず、試作・検証・市場から学ぶ循環を重視（Wantedly）
+              </p>
+            </div>
+            <div class="issue">
+              <span class="lbl est">推定</span>
+              <h3>代表に仕事が集まる</h3>
+              <p>
+                2社の代表として、提案・渉外・発信・判断が磯部様に集まりやすい。
+              </p>
+              <p class="why">
+                <b>根拠</b>　sPods
+                の代表取締役であり、COLDRAW株式会社の共同代表（公式サイト）
+              </p>
+            </div>
+            <div class="issue">
+              <span class="lbl est">推定</span>
+              <h3>COLDRAW の開拓</h3>
+              <p>
+                飲食店・ホテルへの提案、パートナー探し、レシピの共創に人手がかかる。
+              </p>
+              <p class="why">
+                <b>根拠</b
+                >　飲食店・ホテル向けのパートナーアライアンス担当を募集（Wantedly）
+              </p>
+            </div>
+            <div class="issue">
+              <span class="lbl est">推定</span>
+              <h3>発信先が複数ある</h3>
+              <p>
+                公式サイト、PR TIMES、Wantedly、X
+                と、同じ話題を媒体ごとに書き分ける手間がある。
+              </p>
+              <p class="why">
+                <b>根拠</b>　PR TIMES に7本のリリース、X は @spods_media（PR
+                TIMES 企業情報）
+              </p>
+            </div>
+            <div class="issue">
+              <span class="lbl est">推定</span>
+              <h3>共創先の機密を扱う</h3>
+              <p>
+                未公開の研究・試作の情報を、外部の専門家と扱う。AIに入れてよい範囲の線引きが先に必要。
+              </p>
+              <p class="why">
+                <b>根拠</b>　大手企業・研究機関の新規事業・R&amp;D
+                を支援（公式サイト）
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 -->
+      <section id="s3">
+        <div class="wrap">
+          <div class="sec-no">03</div>
+          <h2>生成AIで具体的に実施できること（23項目）</h2>
+          <p class="intro">
+            「最初の一歩」の印は、1か月目から着手でき、効果を測りやすい項目です。各項目の下に、当社のどのご支援で実施するかを記載しています（対応は想定で、内容に応じて変わります）。
+          </p>
+
+          <div class="area">
+            <div class="area-head">
+              <span class="letter">A</span>
+              <h3>安全な土台：ギルド全体でそろえる使い方</h3>
+              <p>
+                社員を置かない組織だからこそ、外部の専門家にも同じルールを配れる形にします。
+              </p>
+            </div>
+            <div class="cards">
+              <div class="card focus">
+                <span class="badge">最初の一歩</span>
+                <span class="id">A1</span>
+                <h4>AIに入れてよい情報の線引き</h4>
+                <p>
+                  共創先の秘密情報、未公開の研究・試作、個人情報を「入れてよい／伏せて入れる／入れない」に分け、1枚のルールにします。
+                </p>
+                <p class="out">
+                  <b>成果物</b>　AI利用ルール1枚（外部メンバー配布用）
+                </p>
+                <p class="svc">
+                  <b>対応</b
+                  >　生成AI活用支援パック（ベーシック）／生成AI活用顧問
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">A2</span>
+                <h4>安全設定と、案件ごとの作業場所の分け方</h4>
+                <p>
+                  学習に使われない設定、共有の範囲、案件ごとの作業場所を決めます。メンバーが抜けても資料は残り、外には出ない形にします。
+                </p>
+                <p class="out">
+                  <b>成果物</b>　設定手順書、案件の作業場所のひな形
+                </p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用支援パック（ベーシック）
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="area">
+            <div class="area-head">
+              <span class="letter">B</span>
+              <h3>ギルド運営と知見の引き継ぎ</h3>
+              <p>
+                案件のたびにゼロから説明しなくて済むように、知見を集めて引き出せるようにします。
+              </p>
+            </div>
+            <div class="cards">
+              <div class="card">
+                <span class="id">B1</span>
+                <h4>プロジェクトビルダーの「専門性マップ」</h4>
+                <p>
+                  約50名の公開プロフィールと得意分野、過去の参加案件を整理します。新しい問いを入れると、チーム編成の候補を3案出します。
+                </p>
+                <p class="out">
+                  <b>変化</b>　チーム組成の検討が、記憶頼みから一覧での比較へ
+                </p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用支援パック（スタンダード）
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">B2</span>
+                <h4>案件をまたいで質問できる知見の置き場</h4>
+                <p>
+                  議事録・提案書・試作の記録を案件ごとに集め、「この案件の経緯は」「似た案件で何が効いたか」を文章で質問できるようにします。
+                </p>
+                <p class="out">
+                  <b>変化</b
+                  >　途中参加のメンバーも、初日から経緯を把握して動ける
+                </p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用支援パック（スタンダード）
+                </p>
+              </div>
+              <div class="card focus">
+                <span class="badge">最初の一歩</span>
+                <span class="id">B3</span>
+                <h4>会議の記録と、宿題の自動配信</h4>
+                <p>
+                  オンライン会議の文字起こしから議事録と宿題の一覧を作り、担当者ごとに届けます。決まったことの言った・言わないを防ぎます。
+                </p>
+                <p class="out"><b>測る指標</b>　議事録1本あたりの作成時間</p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用支援パック（ベーシック）
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">B4</span>
+                <h4>参加メンバー向けの「案件1枚」と手順書</h4>
+                <p>
+                  案件の目的・関係者・決定事項・やってはいけないことを1枚に。繰り返す作業は手順書にして、新しい方の立ち上がりを短くします。
+                </p>
+                <p class="out"><b>成果物</b>　案件1枚のひな形、業務手順書</p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用支援パック（ベーシック）
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="area">
+            <div class="area-head">
+              <span class="letter">C</span>
+              <h3>0→1の探索・企画・試作</h3>
+              <p>
+                調べる・まとめる・形にするまでを速め、検証に回す回数を増やします。
+              </p>
+            </div>
+            <div class="cards">
+              <div class="card">
+                <span class="id">C1</span>
+                <h4>技術シーズと海外事例の定点収集</h4>
+                <p>
+                  論文・特許・海外スタートアップ・展示会の情報を、案件のテーマ別に毎朝集めて要約します。探索の初動を短くします。
+                </p>
+                <p class="out"><b>成果物</b>　テーマ別の朝の要約（毎日自動）</p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用顧問／支援パック（スタンダード）
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">C2</span>
+                <h4>インタビュー・現地調査の分析</h4>
+                <p>
+                  録音から文字起こし、論点の抽出、発言の分類、利用者像のたたき台までを作ります。人は解釈と判断に集中できます。
+                </p>
+                <p class="out"><b>変化</b>　調査の整理にかかる日数を短縮</p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用支援パック（ベーシック）
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">C3</span>
+                <h4>コンセプト案とビジュアルの量産</h4>
+                <p>
+                  1つの問いから複数のコンセプト案を出し、画像生成でコンセプトボードやパッケージ、空間のイメージまで作ります。
+                </p>
+                <p class="out">
+                  <b>変化</b>　比較できる案の数が増え、議論が具体的になる
+                </p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用支援パック（ベーシック）
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">C4</span>
+                <h4>動く試作品を短期間で</h4>
+                <p>
+                  Web やアプリの画面、操作できるデモを生成AIで作ります。UI/UX
+                  の検証や共創先へのデモを、企画書より先に見せられます。
+                </p>
+                <p class="out"><b>成果物</b>　操作できるデモ（Web）</p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用支援パック（スタンダード）
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">C5</span>
+                <h4>事業性評価のたたき台</h4>
+                <p>
+                  市場規模・競合・収支・リスクを、前提を明記した表で作ります。共創先の社内説明に使える形にそろえます。
+                </p>
+                <p class="out"><b>成果物</b>　前提つきの評価表</p>
+                <p class="svc"><b>対応</b>　生成AI活用顧問</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="area">
+            <div class="area-head">
+              <span class="letter">D</span>
+              <h3>提案・渉外と、代表の日々の実務</h3>
+              <p>
+                共創の相談から提案までと、磯部様ご本人の時間を取り戻す支援です。
+              </p>
+            </div>
+            <div class="cards">
+              <div class="card">
+                <span class="id">D1</span>
+                <h4>共創相談の一次対応</h4>
+                <p>
+                  公式サイトのお問い合わせ（会社名・部署・内容）を種類ごとに仕分け、返信の下書きを代表の文体で作ります。送るかどうかは人が決めます。
+                </p>
+                <p class="out"><b>測る指標</b>　初回返信までの時間</p>
+                <p class="svc"><b>対応</b>　生成AI活用顧問</p>
+              </div>
+              <div class="card focus">
+                <span class="badge">最初の一歩</span>
+                <span class="id">D2</span>
+                <h4>共創提案書・企画書の初稿</h4>
+                <p>
+                  過去の案件と受賞歴を素材にした型を作り、相手先の公開情報と課題を入れると初稿ができる状態にします。
+                </p>
+                <p class="out"><b>測る指標</b>　提案書1本あたりの作成時間</p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用顧問／支援パック（ベーシック）
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">D3</span>
+                <h4>公募・助成の探索と申請書の下書き</h4>
+                <p>
+                  官公庁・自治体・研究機関の公募情報を集め、要件と照らし合わせて一覧にします。申請書の下書きまで作ります（該当する案件がある場合）。
+                </p>
+                <p class="out"><b>成果物</b>　公募の一覧、申請書の下書き</p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用支援パック（ベーシック）
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">D4</span>
+                <h4>代表のメール・日程・資料の下支え</h4>
+                <p>
+                  2社分のメール・チャットの仕分け、日程調整、資料の準備を生成AIに移します。磯部様は会う・決める・創るに時間を使えます。
+                </p>
+                <p class="out">
+                  <b>変化</b>　代表の週の時間の使い方を、導入前後で比較
+                </p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用顧問（CEO鈴木・CIO橋本が伴走）
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="area">
+            <div class="area-head">
+              <span class="letter">E</span>
+              <h3>COLDRAW の事業推進</h3>
+              <p>
+                別法人の
+                COLDRAW株式会社で実施する場合の項目です。対象をどちらにするかは面談で決めます。
+              </p>
+            </div>
+            <div class="cards">
+              <div class="card">
+                <span class="id">E1</span>
+                <h4>飲食店・ホテルの開拓リストと個別提案</h4>
+                <p>
+                  候補先の業態・客層・メニューを調べてリストにし、1店ごとに合わせた提案文と紹介資料を作ります。
+                </p>
+                <p class="out"><b>測る指標</b>　提案数、商談につながった割合</p>
+                <p class="svc">
+                  <b>対応</b>　AI営業推進室（条件の確認が必要）／支援パック
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">E2</span>
+                <h4>導入先の声と実績の集約、事例化</h4>
+                <p>
+                  導入先からの感想・提供数・改善要望を集めて整理し、次の改善点と、紹介に使える事例の下書きにします。
+                </p>
+                <p class="out"><b>成果物</b>　導入先ごとの記録、事例の下書き</p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用支援パック（ベーシック）
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">E3</span>
+                <h4>レシピ・メニュー情報の整理と多言語化</h4>
+                <p>
+                  シェフ・バーテンダーと共創したレシピを、素材・季節・場面で探せる形にします。メニューの説明文や英語版も作ります。
+                </p>
+                <p class="out">
+                  <b>成果物</b>　検索できるレシピ集、説明文の多言語版
+                </p>
+                <p class="svc">
+                  <b>対応</b>　生成AI活用支援パック（ベーシック）
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">E4</span>
+                <h4>海外展示会の前後の作業</h4>
+                <p>
+                  英語の説明資料・想定問答を事前に用意し、会期中のメモや名刺の情報を整理して、相手ごとのお礼とフォローの文面まで作ります。
+                </p>
+                <p class="out">
+                  <b>測る指標</b>　会期後1週間以内のフォロー件数
+                </p>
+                <p class="svc">
+                  <b>対応</b>　AI営業推進室（条件の確認が必要）／支援パック
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="area">
+            <div class="area-head">
+              <span class="letter">F</span>
+              <h3>発信と、数字の見える化</h3>
+              <p>
+                1回の作業で複数の媒体に届け、案件と事業の状況を1画面で見られるようにします。
+              </p>
+            </div>
+            <div class="cards">
+              <div class="card">
+                <span class="id">F1</span>
+                <h4>1本の原稿から複数の媒体へ</h4>
+                <p>
+                  プレスリリースの原稿から、公式サイトのお知らせ、X
+                  の投稿、Wantedly
+                  の記事向けの文面を作り分けます。公開前の確認は人が行います。
+                </p>
+                <p class="out">
+                  <b>変化</b>　話題1つあたりの書き分けの手間を削減
+                </p>
+                <p class="svc">
+                  <b>対応</b>　AI営業推進室（条件の確認が必要）／支援パック
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">F2</span>
+                <h4>代表の知見を記事にする</h4>
+                <p>
+                  登壇・取材・社内の議論の記録から、記事の下書きを半自動で作ります。継続して公開できる運用を整えます。
+                </p>
+                <p class="out"><b>成果物</b>　記事の下書きと、公開までの手順</p>
+                <p class="svc">
+                  <b>対応</b>　AI営業推進室（条件の確認が必要）／生成AI活用顧問
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">F3</span>
+                <h4>AI検索で事業内容が正しく伝わるように</h4>
+                <p>
+                  ChatGPT などの AI
+                  検索で貴社がどう説明されるかを診断し、サイトの改善指示書を作り、改善後にもう一度診断します。事前に行った診断の結果は、面談でご説明します。
+                </p>
+                <p class="out">
+                  <b>成果物</b>　診断結果、改善指示書、再診断の結果
+                </p>
+                <p class="svc">
+                  <b>対応</b>　AI営業推進室（条件の確認が必要）／支援パック
+                </p>
+              </div>
+              <div class="card">
+                <span class="id">F4</span>
+                <h4>案件と事業の数字を1画面に</h4>
+                <p>
+                  進行中の案件、メンバーの参加状況、COLDRAW
+                  の導入先数などを1つの画面に集めます。磯部様ご本人が、生成AIと一緒に作り上げる形です。
+                </p>
+                <p class="out">
+                  <b>成果物</b>　経営・マーケティングのダッシュボード
+                </p>
+                <p class="svc">
+                  <b>対応</b>　AI経営・マーケティングコックピット
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 -->
+      <section id="s4">
+        <div class="wrap">
+          <div class="sec-no">04</div>
+          <h2>当社が自社で実施していること</h2>
+          <p class="intro">
+            ご提案する内容は、当社が自分たちの業務で使っている方法です。うまくいった手順を、貴社の業務に合わせて移します。
+          </p>
+          <table class="own">
+            <thead>
+              <tr>
+                <th>当社の実測</th>
+                <th>何をしているか</th>
+                <th>貴社での使い道</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-l="当社の実測">
+                  <span class="big">165<small>本／月</small></span
+                  >提案・診断資料（67社分）<span class="src"
+                    >2026/7/18〜8/18の実測</span
+                  >
+                </td>
+                <td data-l="何をしているか">
+                  相手先の公開情報を調べ、提案書と診断資料の下書きまでを生成AIで作成。人は内容の確認と判断に集中しています。
+                </td>
+                <td data-l="貴社での使い道">
+                  共創提案書の初稿、COLDRAW の個別提案［D2・E1］
+                </td>
+              </tr>
+              <tr>
+                <td data-l="当社の実測">
+                  <span class="big">215<small>記事／2か月</small></span
+                  >note での発信<span class="src"
+                    >2026年8〜9月（8月99＋9月116）</span
+                  >
+                </td>
+                <td data-l="何をしているか">
+                  人が担うのは「テーマを決める」「原稿を確認する」の2つだけ。構成・執筆・図解は半自動です。
+                </td>
+                <td data-l="貴社での使い道">代表の知見の記事化［F2］</td>
+              </tr>
+              <tr>
+                <td data-l="当社の実測">
+                  <span class="big">15<small>本／1時間</small></span
+                  >プレスリリース文面<span class="src"
+                    >教材10枚から展開。文面作成の実績で、配信・掲載の実績ではありません</span
+                  >
+                </td>
+                <td data-l="何をしているか">
+                  テーマと読者を1行入力すると、リリース文面まで展開する手順を整えています。
+                </td>
+                <td data-l="貴社での使い道">1本の原稿から複数の媒体へ［F1］</td>
+              </tr>
+              <tr>
+                <td data-l="当社の実測">
+                  <span class="big">7<small>カテゴリ</small></span
+                  >LLMOアナライザー<span class="src"
+                    >100点満点で診断。AIの回答への掲載・順位は保証しません</span
+                  >
+                </td>
+                <td data-l="何をしているか">
+                  URL
+                  を入力すると、生成AIの検索で引用されやすいサイトかを診断し、改善の指示書まで出す自社ツールです。
+                </td>
+                <td data-l="貴社での使い道">
+                  AI検索で事業内容が正しく伝わるように［F3］
+                </td>
+              </tr>
+              <tr>
+                <td data-l="当社の実測">
+                  <span class="big">15<small>本</small></span
+                  >毎日・毎週の自動実行<span class="src">2026/8/18時点</span>
+                </td>
+                <td data-l="何をしているか">
+                  毎朝、予定・未返信・案件の状況を集めて「今日やること／後回し／確認が必要」に仕分けた一覧が届きます。
+                </td>
+                <td data-l="貴社での使い道">
+                  技術シーズの定点収集、数字の見える化［C1・F4］
+                </td>
+              </tr>
+              <tr>
+                <td data-l="当社の実測">
+                  <span class="big">15.4<small>人分</small></span
+                  >社長1人の生産能力<span class="src"
+                    >1週間の成果物689件＝人手換算759.8時間 ÷
+                    実投入49.5時間。自社基準の人手換算であり、生産性の伸び率ではありません。成果を保証するものではありません</span
+                  >
+                </td>
+                <td data-l="何をしているか">
+                  社長の仕事を「会う・決める・売る」に絞り、それ以外を生成AIへ移した結果の測定値です。
+                </td>
+                <td data-l="貴社での使い道">代表の日々の実務［D4］</td>
+              </tr>
+              <tr>
+                <td data-l="当社の実測">
+                  <span class="big">304<small>社</small></span
+                  >生成AI活用の支援実績<span class="src"
+                    >2026年9月末現在。うち生成AI活用顧問の導入は88人</span
+                  >
+                </td>
+                <td data-l="何をしているか">
+                  業務を選ぶ → その場で試す → 一緒に実装する →
+                  運用を改善する、の4段階で進めています。
+                </td>
+                <td data-l="貴社での使い道">上の23項目すべての進め方</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 05 -->
+      <section id="s5">
+        <div class="wrap">
+          <div class="sec-no">05</div>
+          <h2>対応する当社のご支援</h2>
+          <p class="intro">
+            23項目は、当社の5つのご支援のいずれかで実施します。貴社の体制に合いやすい順に並べています。
+          </p>
+          <div class="svcs">
+            <div class="sv main">
+              <span class="lab">組織・案件の業務改善</span>
+              <h3>生成AI活用支援パック</h3>
+              <p>
+                業務の棚卸しから活用支援、設計・開発まで。ベーシック（共同実施型）は一緒に手を動かす形、スタンダード（BPO型）はシステム連携やカスタム開発まで当社が担います。
+              </p>
+              <dl>
+                <dt>貴社で想定する範囲</dt>
+                <dd>A1・A2、B1〜B4、C2〜C4、D2・D3、E2・E3</dd>
+                <dt>条件</dt>
+                <dd>6か月・4名まで・当社の稼働は月10時間まで</dd>
+              </dl>
+            </div>
+            <div class="sv main">
+              <span class="lab">代表ご本人の実務</span>
+              <h3>生成AI活用顧問</h3>
+              <p>
+                経営者向けのマンツーマン伴走。最適なAIの選定・導入、実務での活用、効果の測定と改善を続けます。
+              </p>
+              <dl>
+                <dt>貴社で想定する範囲</dt>
+                <dd>D1・D2・D4、C1・C5、A1、F2</dd>
+                <dt>条件</dt>
+                <dd>
+                  経営者1名・年間契約。月2回・各30分の
+                  Zoom（CEO鈴木が月1回、CIO橋本が月2回参加）、チャット相談は随時
+                </dd>
+              </dl>
+            </div>
+            <div class="sv">
+              <span class="lab">経営・マーケティングの可視化</span>
+              <h3>AI経営・マーケティングコックピット</h3>
+              <p>
+                経営者ご本人が、経営とマーケティングの情報を判断に使う画面を、生成AIと一緒に作り上げます。到達目標は生産性の実測5倍（目標であり、成果の保証ではありません）。
+              </p>
+              <dl>
+                <dt>貴社で想定する範囲</dt>
+                <dd>F4（あわせて D4）</dd>
+                <dt>条件</dt>
+                <dd>
+                  1名・集中期3か月（週1回60分×12回）＋伴走期9か月（月2回30分）
+                </dd>
+              </dl>
+            </div>
+            <div class="sv">
+              <span class="lab">商談の創出と計測</span>
+              <h3>AI営業推進室</h3>
+              <p>
+                発信・AI検索対策・紹介で商談を増やし、営業を育て、毎月の数字で施策を決める12か月の継続支援です。
+              </p>
+              <dl>
+                <dt>貴社で想定する範囲</dt>
+                <dd>E1・E4、F1〜F3</dd>
+                <dt>条件</dt>
+                <dd>
+                  対象の目安は「BtoB・1件の粗利100万円以上・営業担当3〜10名・経営者が月次の会議に参加」。貴社・COLDRAW
+                  の体制で当てはまるかを確認してからのご案内です
+                </dd>
+              </dl>
+            </div>
+            <div class="sv wide">
+              <span class="lab">卒業後</span>
+              <h3>AI点検整備プラン</h3>
+              <p>
+                上記のご支援を満了・卒業した経営者向けに、ご自身で使う AI
+                環境の月次点検・復旧相談・本番前の確認を続けるプランです。最初の始め方には含めません。
+              </p>
+            </div>
+          </div>
+
+          <p style="margin-top: 28px">
+            費用は、取り組む項目と範囲をうかがったうえで、面談の場でご案内します。
+          </p>
+        </div>
+      </section>
+
+      <!-- 06 -->
+      <section id="s6">
+        <div class="wrap">
+          <div class="sec-no">06</div>
+          <h2>進め方と、最初の90日</h2>
+          <p class="intro">
+            実際の業務から始め、導入前と同じ指標（時間・件数・品質）で効果を確かめます。
+          </p>
+          <div class="steps">
+            <div>
+              <h3>業務を選ぶ</h3>
+              <p>最初の10分で、困っている業務を確認します。</p>
+            </div>
+            <div>
+              <h3>その場で試す</h3>
+              <p>貴社の情報で実演し、取り組む業務を決めます。</p>
+            </div>
+            <div>
+              <h3>一緒に実装する</h3>
+              <p>実務で使う仕組みを作り、導入前後で比べます。</p>
+            </div>
+            <div>
+              <h3>運用を改善する</h3>
+              <p>結果を見て、使い方と仕組みを見直します。</p>
+            </div>
+          </div>
+
+          <div class="plan90">
+            <div class="ph first">
+              <div class="when">1<small>か月目</small></div>
+              <h3>土台と、すぐ効く3つ</h3>
+              <ul>
+                <li>A1・A2　ルール1枚と安全設定</li>
+                <li>B3　会議の記録と宿題の配信</li>
+                <li>D2　共創提案書の初稿</li>
+              </ul>
+              <p class="kpi"><b>測る</b>　議事録・提案書1本あたりの作成時間</p>
+            </div>
+            <div class="ph">
+              <div class="when">2<small>か月目</small></div>
+              <h3>知見を集めて引き出す</h3>
+              <ul>
+                <li>B1　専門性マップ</li>
+                <li>B2　案件をまたぐ知見の置き場</li>
+                <li>C1　技術シーズの定点収集</li>
+              </ul>
+              <p class="kpi"><b>測る</b>　チーム組成と調査の初動にかかる日数</p>
+            </div>
+            <div class="ph">
+              <div class="when">3<small>か月目</small></div>
+              <h3>届ける・広げる</h3>
+              <ul>
+                <li>E1 または F1　開拓と発信</li>
+                <li>F3　AI検索の診断と改善</li>
+                <li>90日の効果を測って見直す</li>
+              </ul>
+              <p class="kpi">
+                <b>測る</b>　提案数・発信数・AI検索での説明のされ方
+              </p>
+            </div>
+          </div>
+          <p class="src" style="margin-top: 12px">
+            上の90日は当社が置いた進行案です。面談でうかがう優先順位に合わせて入れ替えます。
+          </p>
+        </div>
+      </section>
+
+      <!-- 07 -->
+      <section id="s7">
+        <div class="wrap">
+          <div class="sec-no">07</div>
+          <h2>生成AIに任せない仕事を、先に決めます</h2>
+          <p class="intro">
+            当社は仕事を3つの問いで仕分けています。「決める仕事か」「相手の顔を見る必要があるか」「手順を書けば再現できるか」。前の2つは人が担い、3つ目だけを生成AIへ移します。
+          </p>
+          <div class="split">
+            <div class="human">
+              <h3>人が担い続ける仕事</h3>
+              <ul>
+                <li>どの問いに取り組むかの見極めと、最終判断</li>
+                <li>共創先・クリエイター・自治体との対話と信頼関係</li>
+                <li>コンセプトや体験の良し悪しを感じ取ること</li>
+                <li>契約・価格・機密情報の扱いの判断</li>
+              </ul>
+            </div>
+            <div class="ai">
+              <h3>生成AIへ移す仕事</h3>
+              <ul>
+                <li>調べる・要約する・比べる</li>
+                <li>提案書・企画書・記事・説明資料の下書き</li>
+                <li>議事録・宿題・一覧づくり</li>
+                <li>試作の初版（画面・図・画像）</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 style="margin-top: 44px">面談でうかがいたいこと</h3>
+          <ol class="asks">
+            <li>
+              いま、いちばん時間を取られている業務はどれでしょうか（sPods
+              の案件、COLDRAW の事業、磯部様ご本人の実務）。
+            </li>
+            <li>
+              共創先の情報や、未公開の研究・試作の情報を AI
+              に入れることについて、決まりやご不安はありますか。
+            </li>
+            <li>
+              メンバー・サポーターの皆さまは、どの AI
+              ツールをどのくらい使っていますか。共通で使っている道具はありますか。
+            </li>
+            <li>
+              最初に使い始めるのは、磯部様ご本人でしょうか。それとも特定の案件チームでしょうか。
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <div class="notes" id="notes">
+      <div class="wrap">
+        <h2>注記と出典</h2>
+        <ul>
+          <li>
+            本資料は、貴社の公式サイト・PR TIMES・Wantedly
+            の公開情報（2026年11月15日に確認）をもとに当社が作成しました。「推定」と記載した論点は、面談でうかがう内容に合わせて見直します。
+          </li>
+          <li>
+            COLDRAW株式会社は、sPods株式会社とは別の法人です。E
+            の項目を実施する場合の契約先は、面談で確認します。
+          </li>
+          <li>
+            当社の実績値は当社内での測定によるもので、貴社での成果を保証するものではありません。
+          </li>
+          <li>
+            各項目に記載したご支援の対応は想定で、内容に応じて変わることがあります。
+          </li>
+        </ul>
+        <h3>貴社に関する情報の確認元</h3>
+        <ul>
+          <li>
+            <a href="https://spods.co.jp/" rel="noopener"
+              >公式サイト（会社概要・事業内容・Members）</a
+            >／<a href="https://spods.co.jp/member/yokoisobe" rel="noopener"
+              >磯部様のプロフィール</a
+            >／<a href="https://spods.co.jp/news/DF6x9C_-" rel="noopener"
+              >COLDRAW株式会社 設立のお知らせ</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://prtimes.jp/main/html/searchrlp/company_id/115213"
+              rel="noopener"
+              >PR TIMES 企業ページ（プレスリリース7本）</a
+            >／<a
+              href="https://prtimes.jp/main/html/rd/p/000000010.000115213.html"
+              rel="noopener"
+              >CES 2026 出展のお知らせ（2025年12月10日）</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.wantedly.com/companies/company_971044"
+              rel="noopener"
+              >Wantedly 会社ページ</a
+            >／<a
+              href="https://www.wantedly.com/projects/2510833"
+              rel="noopener"
+              >パートナーアライアンス担当の募集</a
+            >／<a
+              href="https://www.wantedly.com/projects/2487298"
+              rel="noopener"
+              >プロジェクトマネージャーアシスタントの募集</a
+            >
+          </li>
+        </ul>
+        <h3>当社の実績値の出典</h3>
+        <ul>
+          <li>
+            支援実績304社・顧問導入88人、ご支援の内容と条件：当社「AI支援メニュー一覧」（2026年11月2日・2026年9月末現在）
+          </li>
+          <li>
+            生産能力15.4人分、提案・診断資料165本（67社分）、自動実行15本：「生産性15.4人分
+            AI経営実測記録」2026年8月21日
+          </li>
+          <li>
+            note
+            215記事：「note発信半自動化支援」（2026年8〜9月）／プレスリリース文面15本：「PR
+            TIMES配信の半自動化」／LLMOアナライザー：「LLMOアナライザー
+            ご紹介資料」
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      <div class="wrap">
+        <p class="sig">鈴木章裕<br />株式会社コミクス 代表取締役</p>
+        <p>
+          <a href="https://www.comix.co.jp/" rel="noopener"
+            >https://www.comix.co.jp/</a
+          >
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
